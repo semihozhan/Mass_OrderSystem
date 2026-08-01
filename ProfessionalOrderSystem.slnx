@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".env" />
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Folder Name="/src/" />
+  <Folder Name="/src/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/OrderSystem.Contracts/OrderSystem.Contracts.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/OrderService/">
+    <Project Path="src/Services/OrderService/OrderService.Api/OrderService.Api.csproj" />
+    <Project Path="src/Services/OrderService/OrderService.Application/OrderService.Application.csproj" />
+    <Project Path="src/Services/OrderService/OrderService.Domain/OrderService.Domain.csproj" />
+    <Project Path="src/Services/OrderService/OrderService.Infrastructure/OrderService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OrderService.IntegrationTests/OrderService.IntegrationTests.csproj" />
+    <Project Path="tests/OrderService.UnitTests/OrderService.UnitTests.csproj" />
+  </Folder>
+</Solution>
